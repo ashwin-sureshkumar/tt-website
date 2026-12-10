@@ -10,6 +10,16 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "mitutoyo-crysta-apex-v544-cmm",
+    title: "New in Our Quality Lab: The Mitutoyo Crysta-Apex V 544 CMM",
+    description:
+      "Tru-Tech Precision has added a Mitutoyo Crysta-Apex V 544 CNC coordinate measuring machine. Here is what it does and what it means for first articles, GD&T verification, and lead times.",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    category: "Quality",
+    image: "/assets/gallery-202512030025.jpg",
+  },
+  {
     slug: "collaborative-engineering-working-with-your-design-team",
     title: "Collaborative Engineering: How Tru-Tech Works with Your Design Team for Better Outcomes",
     description:

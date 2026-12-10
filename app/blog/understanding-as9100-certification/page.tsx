@@ -8,7 +8,7 @@ import { blogPosts, formatDate } from "@/lib/blog";
 import Link from "next/link";
 import { Clock, ArrowLeft } from "lucide-react";
 
-const post = blogPosts[0];
+const post = blogPosts.find((p) => p.slug === "understanding-as9100-certification")!;
 
 export const metadata = createMetadata({
   title: post.title,
