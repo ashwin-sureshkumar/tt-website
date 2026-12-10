@@ -17,7 +17,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-10",
     readTime: "5 min read",
     category: "Quality",
-    image: "/assets/gallery-202512030025.jpg",
+    image: "/assets/mitutoyo-crysta-apex-v-cmm.jpg",
   },
   {
     slug: "collaborative-engineering-working-with-your-design-team",

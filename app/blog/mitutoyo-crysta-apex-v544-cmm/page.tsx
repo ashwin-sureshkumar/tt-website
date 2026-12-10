@@ -74,11 +74,14 @@ export default function CmmArticle() {
           </div>
 
           <article className="prose prose-lg max-w-none">
-            <img
-              src={post.image}
-              alt={post.title}
-              className="w-full h-64 object-cover rounded-lg mb-8"
-            />
+            <figure className="mt-0 mb-8">
+              <img
+                src={post.image}
+                alt="Mitutoyo Crysta-Apex V CNC coordinate measuring machine with a scanning probe measuring a machined part"
+                className="w-full h-64 object-cover rounded-lg my-0"
+              />
+              <figcaption className="text-xs text-gray-500 mt-2">Image courtesy of Mitutoyo</figcaption>
+            </figure>
 
             <p>
               In precision machining, a part is only as good as your ability to prove it. A
